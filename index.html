@@ -337,15 +337,15 @@
                 width: 100%;
                 right: -100%;
             }
-            
+
             .filters {
                 grid-template-columns: 1fr;
             }
-            
+
             .products-grid {
                 grid-template-columns: 1fr;
             }
-            
+
             .header-top {
                 flex-direction: column;
                 gap: 15px;
@@ -353,6 +353,7 @@
             }
         }
     </style>
+    <script src="./src/index.js"></script>
 </head>
 <body>
     <div class="container">
@@ -367,13 +368,13 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="filters">
                 <div class="filter-group">
                     <label for="search">Поиск товаров:</label>
                     <input type="text" id="search" placeholder="Введите название товара...">
                 </div>
-                
+
                 <div class="filter-group">
                     <label for="category-filter">Категория:</label>
                     <select id="category-filter">
@@ -383,7 +384,7 @@
                         <option value="Аксессуары">Аксессуары</option>
                     </select>
                 </div>
-                
+
                 <div class="filter-group">
                     <label for="price-range">Макс. цена:</label>
                     <select id="price-range">
@@ -394,7 +395,7 @@
                         <option value="100000">до 100,000 руб.</option>
                     </select>
                 </div>
-                
+
                 <div class="filter-group">
                     <label for="min-rating">Мин. рейтинг:</label>
                     <select id="min-rating">
@@ -404,7 +405,7 @@
                         <option value="3.5">3.5+</option>
                     </select>
                 </div>
-                
+
                 <div class="filter-group">
                     <label>
                         <input type="checkbox" id="in-stock"> Только в наличии
@@ -450,11 +451,11 @@
             <h2>🛒 Ваша корзина</h2>
             <button class="close-cart" id="close-cart">×</button>
         </div>
-        
+
         <div class="cart-items" id="cart-items">
             <!-- Товары корзины будут здесь -->
         </div>
-        
+
         <div class="cart-total">
             Итого: <span id="cart-total">0</span> руб.
         </div>
